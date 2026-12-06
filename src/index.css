@@ -10,7 +10,7 @@ body {
   min-width: 0;
   min-height: 100vh;
   margin: 0;
-  background: #fff;
+  background: #1a1b2e;
 }
 
 button,
@@ -19,6 +19,6 @@ a {
 }
 
 ::selection {
-  background: #e8e3ff;
-  color: #28233d;
+  background: #c9a9e8;
+  color: #282237;
 }

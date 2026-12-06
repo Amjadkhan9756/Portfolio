@@ -100,7 +100,7 @@ function CubeScene() {
 
         new THREE.MeshBasicMaterial({
 
-          color: 0x7d8aff,
+          color: 0xc9a9e8,
 
           wireframe: true,
 
@@ -120,7 +120,7 @@ function CubeScene() {
 
         new THREE.MeshBasicMaterial({
 
-          color: 0x7794ff,
+          color: 0xd9b6d5,
 
           transparent: true,
 
@@ -132,7 +132,7 @@ function CubeScene() {
 
       sculpture.add(halo);
 
-      const ringColors = [0x9ca9ff, 0xff9b70, 0x6db8ff];
+      const ringColors = [0xc9a9e8, 0xe5b7d2, 0x9eabd4];
 
       const rings = ringColors.map((color, index) => {
 
@@ -539,9 +539,66 @@ function Projects() {
       <SectionHeading
         eyebrow="SELECTED WORK"
         title="A closer look."
-        description="A project built around the idea that professional networking can feel more human."
+        description="Full-stack products focused on useful communities, practical sharing, and secure digital experiences."
       />
-      <article className="project-card">
+      <div className="projects-stack">
+         <article className="project-card">
+          <div className="project-preview borrow-preview">
+            <div className="preview-topbar">
+              <span /><span /><span />
+              <span className="preview-address">borrowItems · community</span>
+            </div>
+            <div className="borrow-preview-content">
+              <div className="borrow-preview-heading">
+                <span>NEIGHBOURHOOD LENDING</span>
+                <strong>Borrow what you need.</strong>
+                <small>Share what you own.</small>
+              </div>
+              <div className="borrow-item-grid">
+                <div className="borrow-item-card"><span className="borrow-item-icon">DR</span><strong>Cordless drill</strong><small>18V · 2 batteries</small></div>
+                <div className="borrow-item-card"><span className="borrow-item-icon">T</span><strong>Camping tent</strong><small>4 person · waterproof</small></div>
+                <div className="borrow-item-card"><span className="borrow-item-icon">G</span><strong>Board game</strong><small>For 3–6 players</small></div>
+              </div>
+            </div>
+            <span className="preview-label">PRODUCT / 2026</span>
+          </div>
+          <div className="project-details">
+            <div className="project-kicker"><span>FEATURED PROJECT</span><span>02 — 02</span></div>
+            <h3>BorrowItems – Local Sharing Platform</h3>
+            <p className="project-tagline">A community marketplace for borrowing and lending everyday items.</p>
+            <p className="project-description">
+              BorrowItems helps people discover useful tools and equipment nearby, list items
+              they own, and arrange borrowing without purchasing things for occasional use.
+              It connects local sharing with authentication, profiles, item listings, and secure management.
+            </p>
+            <div className="project-features">
+              <span>JWT &amp; Google login</span>
+              <span>Item listings &amp; saved items</span>
+              <span>Borrowing &amp; order management</span>
+              <span>Cloudinary media uploads</span>
+            </div>
+            <div className="project-tech">
+              {[
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "JWT",
+              ].map((technology) => <span key={technology}>{technology}</span>)}
+            </div>
+            <a
+              className="button button-primary project-link"
+              href="https://github.com/Amjadkhan9756/borrowItems"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View repository <ArrowIcon diagonal />
+            </a>
+          </div>
+        </article>
+        <article className="project-card">
         <div className="project-preview">
           <div className="preview-topbar">
             <span /><span /><span />
@@ -576,7 +633,7 @@ function Projects() {
           <span className="preview-label">PRODUCT / 2025</span>
         </div>
         <div className="project-details">
-          <div className="project-kicker"><span>FEATURED PROJECT</span><span>01 — 01</span></div>
+          <div className="project-kicker"><span>FEATURED PROJECT</span><span>01 — 02</span></div>
           <h3>postBlogs – Social Blog Platform</h3>
           <p className="project-tagline">A space to share ideas and connect through stories.</p>
           <p className="project-description">
@@ -601,7 +658,9 @@ function Projects() {
             View live project <ArrowIcon diagonal />
           </a>
         </div>
-      </article>
+        </article>
+       
+      </div>
     </section>
   );
 }

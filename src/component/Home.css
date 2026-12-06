@@ -719,6 +719,11 @@
   padding-bottom: 114px;
 }
 
+.projects-stack {
+  display: grid;
+  gap: 28px;
+}
+
 .project-card {
   display: grid;
   overflow: hidden;
@@ -966,6 +971,105 @@
   font-size: 8px;
   font-weight: 650;
   letter-spacing: 1px;
+}
+
+.borrow-preview {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgb(168 200 171 / 23%), transparent 38%),
+    #eef1e8;
+}
+
+.borrow-preview-content {
+  display: grid;
+  min-height: 335px;
+  align-content: start;
+  gap: 22px;
+  padding: 31px 28px 48px;
+}
+
+.borrow-preview-heading {
+  display: grid;
+  max-width: 330px;
+  color: #31513b;
+}
+
+.borrow-preview-heading > span {
+  margin-bottom: 9px;
+  color: #71816f;
+  font-size: 7px;
+  font-weight: 750;
+  letter-spacing: 1.3px;
+}
+
+.borrow-preview-heading > strong {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.borrow-preview-heading > small {
+  margin-top: 7px;
+  color: #657168;
+  font-size: 9px;
+}
+
+.borrow-item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.borrow-item-card {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  padding: 11px;
+  border: 1px solid rgb(49 81 59 / 9%);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 84%);
+  box-shadow: 0 8px 20px rgb(47 64 45 / 7%);
+}
+
+.borrow-item-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  margin-bottom: 4px;
+  border-radius: 9px;
+  background: #dfe7d5;
+  color: #52644f;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.borrow-item-card:nth-child(2) .borrow-item-icon {
+  background: #ead8b9;
+  color: #75623f;
+}
+
+.borrow-item-card:nth-child(3) .borrow-item-icon {
+  background: #e8d1c8;
+  color: #806358;
+}
+
+.borrow-item-card strong,
+.borrow-item-card small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.borrow-item-card strong {
+  color: #2c4033;
+  font-family: "Manrope", sans-serif;
+  font-size: 9px;
+}
+
+.borrow-item-card small {
+  color: #838a80;
+  font-size: 7px;
 }
 
 .project-details {
@@ -1800,4 +1904,319 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+.portfolio {
+  --ink: #f2eff8;
+  --muted: #bbb6c9;
+  --faint: #a39db3;
+  --accent: #c9a9e8;
+  --accent-dark: #b98fd8;
+  --line: rgb(224 210 244 / 14%);
+  --paper: #1a1b2e;
+  --soft: #202137;
+  background:
+    radial-gradient(ellipse at 0% 20%, rgb(143 111 177 / 22%), transparent 39%),
+    radial-gradient(ellipse at 100% 70%, rgb(91 111 153 / 13%), transparent 36%),
+    #1a1b2e;
+  color: var(--ink);
+}
+
+.site-header {
+  border-bottom-color: rgb(231 222 245 / 9%);
+  background: rgb(25 26 44 / 82%);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #c9a9e8, #e5b7d2);
+  color: #242033;
+}
+
+.brand-mark > span,
+.brand-name > span,
+.footer-brand > span {
+  color: #e5b7d2;
+}
+
+.nav-links a,
+.hero-socials > a,
+.scroll-cue,
+.stat > span,
+.skill-number,
+.project-kicker,
+.preview-label,
+.journey-meta,
+.footer-inner > span {
+  color: #b9b4c8;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: #e7bfdc;
+}
+
+.button-primary {
+  background: linear-gradient(110deg, #c7a8e7, #e2b5d1);
+  box-shadow: 0 7px 22px rgb(195 157 222 / 18%);
+  color: #282237 !important;
+}
+
+.button-primary:hover {
+  background: linear-gradient(110deg, #d5b9ef, #edc5dc);
+  box-shadow: 0 9px 26px rgb(195 157 222 / 25%);
+}
+
+.button-outline {
+  border-color: rgb(218 205 239 / 22%);
+  background: rgb(255 255 255 / 3%);
+  color: #e5e0ed;
+}
+
+.button-outline:hover {
+  border-color: rgb(207 174 232 / 55%);
+  background: rgb(201 169 232 / 10%);
+  color: #f1d8e8;
+}
+
+.availability {
+  border-color: rgb(201 169 232 / 28%);
+  background: rgb(201 169 232 / 9%);
+  color: #dfc5ef;
+}
+
+.availability-dot {
+  background: #e5b7d2;
+  box-shadow: 0 0 0 3px rgb(229 183 210 / 14%);
+}
+
+.hero-intro,
+.hero-description,
+.about-detail > p,
+.section-heading > p,
+.project-description,
+.journey-company,
+.journey-card > ul > li,
+.certification-note p {
+  color: #bbb6c9;
+}
+
+.hero-socials .social-mark {
+  border-color: rgb(218 205 239 / 22%);
+  color: #dfc5ef;
+}
+
+.visual-glow {
+  background: radial-gradient(circle, rgb(194 162 226 / 28%), rgb(229 183 210 / 12%) 46%, transparent 72%);
+}
+
+.portrait-frame {
+  border-color: rgb(232 219 246 / 42%);
+  background: #29283a;
+  box-shadow: 0 23px 65px rgb(0 0 0 / 32%);
+}
+
+.portrait-frame:hover {
+  box-shadow: 0 30px 80px rgb(0 0 0 / 42%);
+}
+
+.orbit-chip {
+  border-color: rgb(224 210 244 / 19%);
+  background: rgb(38 38 59 / 92%);
+  box-shadow: 0 8px 26px rgb(0 0 0 / 24%);
+  color: #e8e2ef;
+}
+
+.visual-index,
+.section-heading > p,
+.stat > span {
+  color: #b9b4c8;
+}
+
+.scroll-cue > span {
+  border-color: rgb(224 210 244 / 30%);
+}
+
+.section-muted {
+  background:
+    radial-gradient(ellipse at 87% 14%, rgb(154 127 195 / 10%), transparent 36%),
+    var(--soft);
+}
+
+.eyebrow {
+  color: #dfb9df;
+}
+
+.eyebrow-dot {
+  background: #e5b7d2;
+  box-shadow: 0 0 0 3px rgb(229 183 210 / 13%);
+}
+
+.skill-card,
+.project-card,
+.journey-card,
+.certification-note {
+  border-color: rgb(224 210 244 / 14%);
+  background: rgb(39 39 60 / 78%);
+  box-shadow: 0 14px 45px rgb(0 0 0 / 13%);
+}
+
+.skill-card:hover {
+  border-color: rgb(201 169 232 / 45%);
+  box-shadow: 0 15px 34px rgb(0 0 0 / 24%);
+}
+
+.skill-card-accent,
+.project-features > span::before,
+.journey-card > ul > li::before {
+  color: #d7b4e8;
+}
+
+.skill-tag,
+.project-tech > span {
+  border-color: rgb(224 210 244 / 13%);
+  background: rgb(255 255 255 / 4%);
+  color: #d4cedf;
+}
+
+.project-preview {
+  background:
+    radial-gradient(ellipse at 24% 17%, rgb(185 143 216 / 20%), transparent 46%),
+    #24243a;
+}
+
+.borrow-preview {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgb(138 171 160 / 16%), transparent 38%),
+    #202738;
+}
+
+.borrow-preview-heading,
+.borrow-item-card strong {
+  color: #e8e2ef;
+}
+
+.borrow-preview-heading > span,
+.borrow-preview-heading > small,
+.borrow-item-card small {
+  color: #bbb6c9;
+}
+
+.borrow-item-card {
+  border-color: rgb(224 210 244 / 12%);
+  background: rgb(37 37 58 / 88%);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 12%);
+}
+
+.preview-topbar {
+  border-bottom-color: rgb(224 210 244 / 10%);
+  background: rgb(255 255 255 / 3%);
+}
+
+.preview-topbar > span:not(.preview-address) {
+  background: #b4a9c5;
+}
+
+.preview-address,
+.preview-post,
+.preview-profile {
+  border-color: rgb(224 210 244 / 12%);
+  background: rgb(37 37 58 / 90%);
+  color: #b9b4c8;
+}
+
+.preview-rail,
+.preview-greeting,
+.project-kicker,
+.preview-label,
+.journey-meta {
+  color: #b9b4c8;
+}
+
+.preview-headline {
+  color: #f0ebf6;
+}
+
+.preview-subline,
+.preview-lines > span,
+.profile-line {
+  background: rgb(224 210 244 / 20%);
+}
+
+.preview-avatar,
+.profile-avatar {
+  background: #cdb3e5;
+  color: #312740;
+}
+
+.preview-avatar-blue {
+  background: #d9b6ce;
+  color: #442c43;
+}
+
+.profile-cover {
+  background: linear-gradient(118deg, #9e8bc5, #c4a6d9 62%, #d9aebf);
+}
+
+.profile-name,
+.project-tagline,
+.project-features > span,
+.journey-card h4,
+.certification-note p > strong {
+  color: #e8e2ef;
+}
+
+.project-tech > span {
+  background: rgb(255 255 255 / 4%);
+}
+
+.journey-marker {
+  border-color: #28273d;
+  background: #e5b7d2;
+  box-shadow: 0 0 0 3px rgb(229 183 210 / 17%);
+}
+
+.journey-marker-blue {
+  background: #c9a9e8;
+  box-shadow: 0 0 0 3px rgb(201 169 232 / 17%);
+}
+
+.education-badge {
+  border-color: rgb(201 169 232 / 26%);
+  background: rgb(201 169 232 / 9%);
+  color: #dfc5ef;
+}
+
+.certification-note:hover {
+  border-color: rgb(201 169 232 / 45%);
+  background: rgb(46 44 68 / 94%);
+}
+
+.certification-mark {
+  color: #e5b7d2;
+}
+
+.contact-section {
+  background:
+    radial-gradient(ellipse at 89% 31%, rgb(163 130 207 / 20%), transparent 34%),
+    radial-gradient(ellipse at 10% 110%, rgb(114 95 161 / 17%), transparent 43%),
+    #1b1b2d;
+}
+
+.contact-section .eyebrow,
+.contact-section .section-heading h2 > span,
+.contact-details > a:hover {
+  color: #e5b7d2;
+}
+
+.contact-section .eyebrow-dot {
+  background: #e5b7d2;
+  box-shadow: 0 0 0 3px rgb(229 183 210 / 13%);
+}
+
+.site-footer {
+  background: #171827;
+}
+
+.portfolio :focus-visible {
+  outline-color: #d2afe8;
 }
