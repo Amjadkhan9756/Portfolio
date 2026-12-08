@@ -564,7 +564,7 @@ function Projects() {
           </div>
           <div className="project-details">
             <div className="project-kicker"><span>FEATURED PROJECT</span><span>02 — 02</span></div>
-            <h3>BorrowItems – Local Sharing Platform</h3>
+            <h3>BorrowItems – Social Borrowing Platform </h3>
             <p className="project-tagline">A community marketplace for borrowing and lending everyday items.</p>
             <p className="project-description">
               BorrowItems helps people discover useful tools and equipment nearby, list items
