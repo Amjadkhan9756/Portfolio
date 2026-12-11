@@ -4,7 +4,7 @@ import "./Home.css";
 const RESUME = "/Amjad_Khan.pdf";
 
 const links = {
-  email: "mailto:amjadkhann.tech@gmail.com",
+  email: "https://mail.google.com/mail/?view=cm&fs=1&to=amjadkhann.tech@gmail.com",
   phone: "tel:9756859054",
   linkedin: "https://linkedin.com/in/amjad-khan-209363320",
   github: "https://github.com/Amjadkhan9756",
@@ -706,7 +706,7 @@ function Experience() {
             </article>
             <a
               className="certification-note"
-              href="/Vitsoft_Internship_Certificate.pdf"
+              href="https://github.com/Amjadkhan9756/certification/blob/main/Amjadkhann.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -734,11 +734,18 @@ function Contact() {
           description="Have a project, an opportunity, or just want to say hello? My inbox is always open."
         />
         <div className="contact-actions">
-          <a className="button button-primary contact-button" href={links.email}>
+          <a
+            className="button button-primary contact-button"
+            href={links.email}
+            target="_blank"
+            rel="noreferrer"
+          >
             Say hi <ArrowIcon diagonal />
           </a>
           <div className="contact-details">
-            <a href={links.email}>amjadkhann.tech@gmail.com</a>
+            <a href={links.email} target="_blank" rel="noreferrer">
+              amjadkhann.tech@gmail.com
+            </a>
             <a href={links.phone}>{links.phone.replace("tel:", "")}</a>
           </div>
         </div>
