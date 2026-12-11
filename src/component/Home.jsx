@@ -706,7 +706,7 @@ function Experience() {
             </article>
             <a
               className="certification-note"
-              href="https://github.com/Amjadkhan9756/certification/blob/main/Amjadkhann.pdf"
+              href="/Amjadkhann.pdf"
               target="_blank"
               rel="noreferrer"
             >
