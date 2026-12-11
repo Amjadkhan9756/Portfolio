@@ -614,7 +614,7 @@
 
 .stats-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   margin-top: 52px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
@@ -1366,9 +1366,16 @@
   color: #b4b1bf;
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 24px;
+  margin-top: 4px;
+}
+
 .contact-button {
   min-height: 44px;
-  margin-top: 4px;
   padding-inline: 17px;
   font-size: 12px;
 }
@@ -1394,6 +1401,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px 24px;
+  font-size: 11px;
 }
 
 .contact-details > a {
@@ -1866,6 +1874,11 @@
     letter-spacing: -3.4px;
   }
 
+  .contact-actions {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
   .contact-bottom {
     flex-direction: column;
     align-items: flex-start;
@@ -1875,7 +1888,7 @@
 
   .contact-details {
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
   }
 
   .footer-inner {

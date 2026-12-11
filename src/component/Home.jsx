@@ -496,7 +496,6 @@ function About() {
         </div>
       </div>
       <div className="stats-strip">
-        <div className="stat"><strong>03<span>+</span></strong><span>YEARS LEARNING &amp; BUILDING</span></div>
         <div className="stat"><strong>10<span>+</span></strong><span>REUSABLE UI COMPONENTS</span></div>
         <div className="stat"><strong>180<span>+</span></strong><span>HOURS OF DEVELOPMENT TRAINING</span></div>
         <div className="stat"><strong>2027</strong><span>B.TECH GRADUATION</span></div>
@@ -734,14 +733,16 @@ function Contact() {
           title={<>Let’s make it<br /><span>happen.</span></>}
           description="Have a project, an opportunity, or just want to say hello? My inbox is always open."
         />
-        <a className="button button-primary contact-button" href={links.email}>
-          Say hello <ArrowIcon diagonal />
-        </a>
-        <div className="contact-bottom">
+        <div className="contact-actions">
+          <a className="button button-primary contact-button" href={links.email}>
+            Say hi <ArrowIcon diagonal />
+          </a>
           <div className="contact-details">
             <a href={links.email}>amjadkhann.tech@gmail.com</a>
             <a href={links.phone}>{links.phone.replace("tel:", "")}</a>
           </div>
+        </div>
+        <div className="contact-bottom">
           <span>BAREILLY, INDIA · OPEN TO JOBS</span>
         </div>
       </div>
