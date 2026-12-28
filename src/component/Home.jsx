@@ -589,11 +589,11 @@ function Projects() {
             </div>
             <a
               className="button button-primary project-link"
-              href="https://github.com/Amjadkhan9756/borrowItems"
+              href="https://borrow-items.vercel.app/"
               target="_blank"
               rel="noreferrer"
             >
-              View repository <ArrowIcon diagonal />
+              View live project <ArrowIcon diagonal />
             </a>
           </div>
         </article>
