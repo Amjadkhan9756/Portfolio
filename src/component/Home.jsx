@@ -706,7 +706,7 @@ function Experience() {
             </article>
             <a
               className="certification-note"
-              href="/Amjadkhann.pdf"
+              href="/Vitsoft_Internship_Certificate.pdf"
               target="_blank"
               rel="noreferrer"
             >
